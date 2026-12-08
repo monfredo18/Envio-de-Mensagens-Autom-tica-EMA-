@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disparo WhatsApp (protótipo)</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+  <h1>Disparo WhatsApp</h1>
+  <span id="contadorMes" class="contador"></span>
+</header>
+<div class="aviso">⚠️ <b>Protótipo:</b> nada é enviado de verdade. Os dados ficam só neste navegador (localStorage) até ligarmos o banco e a API da Meta.</div>
+
+<nav>
+  <button id="tabEnviar" class="ativa">Enviar</button>
+  <button id="tabRegistros">Registros <span id="badge" class="badge" hidden>0</span></button>
+</nav>
+
+<main>
+  <section id="telaEnviar">
+    <label for="numeros">Números (um por linha, ou separados por vírgula/ponto e vírgula)</label>
+    <textarea id="numeros" rows="6" placeholder="(11) 99999-9999&#10;+55 21 98888-7777"></textarea>
+    <div class="dica">Sem código de país, assume Brasil (+55).</div>
+
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" rows="5" placeholder="Digite a mensagem..."></textarea>
+    <div class="dica">Na API real, a 1ª mensagem precisa ser um template aprovado pela Meta.</div>
+
+    <div class="check">
+      <input type="checkbox" id="optin">
+      <label for="optin" class="label-check">Confirmo que essas pessoas deram consentimento (opt-in) para receber mensagens por WhatsApp.</label>
+    </div>
+    <button class="primario" id="btnEnviar" disabled>Enviar</button>
+    <div id="resultado"></div>
+  </section>
+
+  <section id="telaRegistros" hidden>
+    <div class="barra">
+      <input type="search" id="busca" placeholder="Buscar número...">
+      <span class="aviso-mes">Registros do mês anterior são apagados automaticamente.</span>
+    </div>
+    <div id="tabelaWrap"></div>
+  </section>
+</main>
+<div id="toast"></div>
+
+<script src="../js/app.js"></script>
+</body>
+</html>
