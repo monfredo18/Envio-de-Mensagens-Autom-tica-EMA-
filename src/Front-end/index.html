@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Disparo WhatsApp (protótipo)</title>
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -13,7 +13,7 @@
     <h1>Disparo WhatsApp</h1>
     <span id="contadorMes" class="contador"></span>
   </header>
-  <div class="aviso">⚠️ <b>Protótipo:</b> nada é enviado de verdade. Os dados ficam só neste navegador (localStorage)
+  <div class="aviso"><b>Protótipo:</b> nada é enviado de verdade. Os dados ficam só neste navegador (localStorage)
     até ligarmos o banco e a API da Meta.</div>
 
   <nav>
@@ -24,7 +24,7 @@
   <main>
     <section id="telaEnviar">
       <label for="numeros">Números (um por linha, ou separados por vírgula/ponto e vírgula)</label>
-      <textarea id="numeros" rows="6" placeholder="(11) 99999-9999&#10;+55 21 98888-7777"></textarea>
+      <textarea id="numeros" rows="6" placeholder="(11) 99999-9999&#10;(21) 98888-7777"></textarea>
       <div class="dica">Sem código de país, assume Brasil (+55).</div>
 
       <label for="mensagem">Mensagem</label>
@@ -50,7 +50,7 @@
   </main>
   <div id="toast"></div>
 
-  <script src="../js/app.js"></script>
+  <script src="app.js"></script>
 </body>
 
 </html>
